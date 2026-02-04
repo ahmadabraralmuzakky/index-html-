@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="id">
+ <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hijama & Wellness Care — Pijat • Bekam Cupping• Bekam Lintah • Gurah</title>
+  <meta name="description" content="Hijama & Wellness Care — Terapi pijat, Bekam Cupping, Bekam Lintah, dan Gurah. Booking mudah lewat WhatsApp.">
+<style>
+/* =============================
+   ROOT COLOR SYSTEM
+============================= */
+:root {
+  --primary: #0B5F4B;
+  --accent: #1FA37C;
+  --soft-bg: #F4FBF8;
+  --text-dark: #1F2937;
+  --muted: #6B7280;
+  --border: #E5E7EB;
+}
+
+/* =============================
+   RESET & BODY
+============================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background: #FFFFFF;
+  color: #111;
+  padding: 16px;
+}
+
+.wrap {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+/* =============================
+   HEADER
+============================= */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.brand h1 {
+  font-size: 20px;
+  color: var(--primary);
+}
+
+.brand p {
+  font-size: 14px;
+  color: #6B6B6B;
+}
+
+nav button {
+  margin-left: 8px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* =============================
+   BUTTON
+============================= */
+.btn-primary {
+  background: linear-gradient(90deg, #0B5F4B, #1FA37C);
+  color: #fff;
+}
+
+.btn-ghost {
+  border: 1px solid #0B5F4B;
+  color: #0B5F4B;
+  background: transparent;
+}
+
+/* =============================
+   HERO
+============================= */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  background: linear-gradient(
+    180deg,
+    rgba(25,107,74,0.06),
+    rgba(198,154,78,0.03)
+  );
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.hero-left {
+  flex: 1;
+  min-width: 200px;
+  margin-bottom: 10px;
+}
+
+.hero-left h2 {
+  font-size: 22px;
+  margin: 10px 0;
+  color: var(--primary);
+}
+
+.hero-left p {
+  color: #6B6B6B;
+}
+
+.hero-ctas button {
+  margin-top: 10px;
+  margin-right: 8px;
+}
+
+/* =============================
+   SECTION & CARD
+============================= */
+section {
+  margin-bottom: 32px;
+}
+
+.section-soft,
+.hero,
+.testimoni,
+#pricing,
+#booking,
+footer {
+  background: var(--soft-bg);
+}
+
+.card {
+  background: #FFFFFF;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* =============================
+   GRID
+============================= */
+.grid {
+  display: grid;
+  gap: 12px;
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* =============================
+   PRICE & MUTED
+============================= */
+.muted {
+  color: #6B6B6B;
+  font-size: 13px;
+}
+
+.price {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* =============================
+   TESTIMONI
+============================= */
+.testimoni {
+  padding: 24px 16px;
+  border-radius: 16px;
+}
+
+.testi-card {
+  background: #FFFFFF;
+  border: 1px solid #CFE7DA;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.testi-star {
+  color: #F5B942;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.testi-text {
+  color: #1E2D28;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.testi-name {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* =============================
+   SERVICE
+============================= */
+.section-soft {
+  padding: 32px 16px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  gap: 12px;
+  border: 1px solid var(--border);
+  margin-bottom: 14px;
+}
+
+.service-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.service-title {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.service-desc {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* =============================
+   FOOTER
+============================= */
+footer {
+  padding: 24px 16px;
+  text-align: center;
+  color: #6B6B6B;
+}
+
+footer div:last-child {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* =============================
+   FLOATING WA
+============================= */
+.wa-fab {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  background: linear-gradient(90deg, #0B5F4B, #1FA37C);
+  color: #fff;
+  border-radius: 60px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 16px 40px rgba(25,107,74,0.18);
+  z-index: 100;
+}
+
+/* =============================
+   RESPONSIVE
+============================= */
+@media (max-width: 880px) {
+  .hero {
+    flex-direction: column;
+  }
+  .grid-3,
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+ </head>
+ <body>
+  <div class="wrap">
+   <header>
+    <div class="brand">
+     <h2>Hijama & Wellness Care</h2>
+      <h1>Terapi Panggilan ke rumah</h1>
+     <p>Pijat • Bekam Cupping • Bekam Lintah • Gurah</p>
+    </div>
+    <nav>
+     <button class="btn-primary" onclick="scrollToSection('services')">Layanan</button>
+     <button class="btn-primary" onclick="scrollToSection('pricing')">Harga</button>
+     <button type="button"
+        class="btn-primary"
+        onclick="bookViaWhatsApp(event)">
+  Booking via WhatsApp
+</button>
+    </nav>
+   </header>
+   <section class="hero card">
+    <div class="hero-left">
+     <h2>Layanan terapi alami berbasis sunnah dan kesehatan holistik, dengan pendekatan perawatan yang aman, nyaman, dan penuh kepedulian.</h2>
+     <p>Hadir untuk menghilangkan pegal, melancarkan peredaran darah, dan meredakan gangguan pernapasan dengan pendekatan alami.</p>
+     <div class="hero-ctas">
+      <button class="btn-primary" onclick="openWhatsApp()">Chat WhatsApp</button>
+      <button class="btn-primary" onclick="scrollToSection('booking')">Booking Jadwal</button>
+     </div>
+     <p class="muted">Jam operasional: 08.00 – 22.00 WIB • Home visit tersedia di Jakarta &amp; sekitar</p>
+    </div>
+     
+     <div class="testimoni">
+  <h2>Testimoni Pasien</h2>
+  <p>Pengalaman pasien setelah menjalani terapi bersama kami</p>
+
+  <div class="testi-card">
+    <div class="testi-star">★★★★★</div>
+    <div class="testi-text">
+      Alhamdulillah setelah bekam, badan terasa jauh lebih ringan,
+      pegal di punggung berkurang, dan tidur jadi lebih nyenyak.
+      Pelayanannya ramah dan profesional.
+    </div>
+    <div class="testi-name">— Abdullah, Jakarta Timur</div>
+  </div>
+
+  <div class="testi-card">
+    <div class="testi-star">★★★★★</div>
+    <div class="testi-text">
+      Pijatnya enak dan tepat di titik pegal. Badan langsung rileks
+      dan segar. InsyaAllah akan rutin terapi di sini.
+    </div>
+    <div class="testi-name">— Hasan, Bogor</div>
+  </div>
+
+  <div class="testi-card">
+    <div class="testi-star">★★★★★</div>
+    <div class="testi-text">
+      Setelah gurah, pernapasan terasa lebih lega dan ringan.
+      Prosesnya nyaman dan ditangani dengan baik.
+    </div>
+    <div class="testi-name">— Muhammad, Jakarta Timur</div>
+  </div>
+</div>
+   </section>
+     <section class="section-soft" id="services">
+  <h2 style="color:var(--primary); margin-bottom:16px;">
+    Layanan Kami
+  </h2>
+
+  <div class="service-card">
+    <div class="service-icon">P</div>
+    <div>
+      <div class="service-title">Pijat Terapi</div>
+      <div class="service-desc">
+        Melemaskan otot, mengurangi pegal, dan melancarkan peredaran darah.
+      </div>
+    </div>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">B</div>
+    <div>
+      <div class="service-title">Bekam Cupping</div>
+      <div class="service-desc">
+        Mengeluarkan darah kotor, membantu detoks tubuh, dan meningkatkan stamina.
+      </div>
+    </div>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">L</div>
+    <div>
+      <div class="service-title">Bekam Lintah</div>
+      <div class="service-desc">
+        Menggunakan lintah terpilih untuk membantu melancarkan peredaran darah dan pemulihan tubuh.
+      </div>
+    </div>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">G</div>
+    <div>
+      <div class="service-title">Gurah</div>
+      <div class="service-desc">
+        Membersihkan lendir & dahak agar pernapasan lebih lega dan segar.
+      </div>
+    </div>
+  </div>
+</section>
+   
+     
+  <section class="section-soft" id="pricing">
+  <div class="card">
+
+    <h3 class="card-title">Harga Paket</h3>
+
+    <div class="grid grid-3" style="margin-top:12px">
+
+  <div class="grid grid-3" style="margin-top:12px">
+
+     <div class="pkg">
+      <h4>Bekam Cupping basah</h4>
+      <div class="price">Rp 175.000</div>
+        <p class="muted">Durasi 30–60 menit</p>
+    </div>
+   
+
+    <div class="pkg">
+      <h4>Pijat full body</h4>
+      <div class="price">Rp 175.000</div>
+      <p class="muted">Durasi 60 menit</p>
+    </div>
+
+
+    <div class="pkg">
+      <h4>Gurah saluran pernafasan</h4>
+      <div class="price">Rp 125.000</div>
+       <p class="muted">Durasi sesuai kondisi tubuh</p>
+    </div>
+    
+    
+      <div class="pkg">
+      <h4>Terapi lainnya</h4>
+      <div class="muted">Bekam kering, Bekam luncur, Pijat bayi</div>
+      <div class="price">Rp 125.000</div>
+      <p class="muted">Durasi menyesuaikan</p>
+    </div>
+    
+    <div class="pkg">
+      <h4>Paket Hemat</h4>
+      <div class="muted">Pijat + Bekam</div>
+      <div class="price">Rp 300.000</div>
+      <p class="muted">Durasi 90–120 menit</p>
+    </div>
+
+    <div class="pkg">
+      <h4>Paket Premium</h4>
+      <div class="muted">Pijat + Bekam + Gurah</div>
+      <div class="price">Rp 400.000</div>
+      <p class="muted">Durasi 120–150 menit</p>
+    </div>
+    
+ 
+
+  </div>
+</section>
+   <section class="card" id="booking">
+    <h3>Booking Jadwal</h3>
+    <p class="muted">Isi form singkat di bawah, lalu tekan Booking via WhatsApp. Kami akan membalas untuk konfirmasi.</p>
+    <div style="margin-top:12px">
+     <div class="form-row" style="display:flex;gap:8px;flex-wrap:wrap">
+      <input id="name" placeholder="Nama" style="flex:1;padding:8px;border-radius:8px;border:1px solid #ccc"> <input id="phone" placeholder="No. HP" style="flex:1;padding:8px;border-radius:8px;border:1px solid #ccc">
+     </div>
+      <div class="form-row" style="margin-top:8px">
+  <label class="muted" style="display:block;margin-bottom:4px">
+    Jenis kelamin pasien:
+  </label>
+
+  <label style="margin-right:16px">
+    <input type="radio" name="gender" value="Pria" required>
+    Pria
+  </label>
+
+  <label>
+    <input type="radio" name="gender" value="Wanita" required>
+    Wanita
+  </label>
+</div>
+      
+    <div class="form-row" style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap">
+  <select id="service" style="flex:1;padding:8px;border-radius:8px;border:1px solid #ccc">
+
+    <option value="Bekam Cupping basah">Bekam Cupping basah— Rp 175.000</option>
+    <option value="Pijat full body">Pijat full body — Rp 175.000</option>
+    <option value="Gurah saluran pernafasan">Gurah saluran pernafasan — Rp 125.000</option>
+    <option value="Terapi lainnya">Terapi Lainnya — Rp 125.000</option>
+    <option value="Paket hemat">Paket hemat — Rp 300.000</option>
+    <option value="Paket Premium">Paket Premium — Rp 400.000</option>
+
+  </select>
+
+  <input id="date" type="date"
+         style="flex:1;padding:8px;border-radius:8px;border:1px solid #ccc">
+
+  <input id="time" type="time"
+         style="flex:1;padding:8px;border-radius:8px;border:1px solid #ccc">
+</div>
+     <div style="margin-top:8px">
+      <textarea id="note" rows="3" placeholder="Catatan keluhan" style="width:100%;padding:8px;border-radius:8px;border:1px solid #ccc"></textarea>
+     </div>
+     <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+      <button type="button"
+        class="btn-primary"
+        onclick="bookViaWhatsApp(event)">
+  Booking via WhatsApp
+</button>
+      <button class="btn-ghost" onclick="clearBookingForm()">Reset</button>
+     </div>
+    </div>
+   </section>
+   <footer>
+    <div style="margin-top:6px;color:#196B4A;font-weight:600">
+  Hijama & Wellnes Care 
+</div>
+ <div style="margin-top:6px;color:#196B4A;font-weight:600">
+  "Mencegah lebih baik, daripada Mengobati" 🤗
+</div>
+   </footer>
+  </div>
+  <button class="wa-fab" onclick="openWhatsApp()">Chat WhatsApp</button>
+<script>
+const whatsappNumber = '6282229799125';
+
+function openWhatsApp(){
+  const text = encodeURIComponent(
+    'Assalamualaikum. Saya ingin bertanya tentang layanan di Hijama & Wellness Care.'
+  );
+  window.open('https://wa.me/' + whatsappNumber + '?text=' + text, '_blank');
+}
+
+function scrollToSection(id){
+  document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+
+function clearBookingForm(){
+  document.getElementById('name').value='';
+  document.getElementById('phone').value='';
+  document.getElementById('date').value='';
+  document.getElementById('time').value='';
+  document.getElementById('note').value='';
+  document.getElementById('service').selectedIndex=0;
+
+  document.querySelectorAll('input[name="gender"]').forEach(r => r.checked = false);
+}
+
+function bookViaWhatsApp(e){
+  if(e) e.preventDefault();
+
+  const name = document.getElementById('name').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const service = document.getElementById('service').value;
+  const date = document.getElementById('date').value;
+  const time = document.getElementById('time').value;
+  const note = document.getElementById('note').value.trim();
+
+  const genderEl = document.querySelector('input[name="gender"]:checked');
+  const gender = genderEl ? genderEl.value : '';
+
+  if(!name || !phone || !gender || !date || !time){
+    alert('Mohon lengkapi Nama, No. HP, Jenis Kelamin, Tanggal, dan Waktu.');
+    return;
+  }
+
+  let msg =
+`Assalamualaikum. Saya ingin melakukan booking di Hijama & Wellness Care.
+
+• Nama: ${name}
+• No. HP: ${phone}
+• Jenis Kelamin: ${gender}
+• Layanan: ${service}
+• Tanggal: ${date}
+• Waktu: ${time}`;
+
+  if(note){
+    msg += `\n• Catatan: ${note}`;
+  }
+
+  msg += `\n\nMohon konfirmasi ketersediaan. Terima kasih.`;
+
+  window.open(
+    'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(msg),
+    '_blank'
+  );
+}
+</script>
+   
+ </body>
+</html>
